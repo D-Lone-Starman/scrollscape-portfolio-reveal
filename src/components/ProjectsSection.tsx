@@ -34,7 +34,7 @@ const ProjectsSection = () => {
       technologies: ["React", "Firebase", "CSS3", "JavaScript"],
       gradient: "from-cyan-500 to-blue-500",
       image: bookverseImage,
-      githubUrl: "https://github.com/D-Lone-Starman/projeto-final",
+      githubUrl: "https://github.com/D-Lone-Starman/Projetofinal-Estrella",
       liveUrl: "https://projeto-final-c21d3.web.app/"
     },
     {
