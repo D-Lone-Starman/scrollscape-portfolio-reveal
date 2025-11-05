@@ -35,10 +35,15 @@ const translations = {
     'about.trait4': 'Firebase Integration',
     
     // Skills Section
-    'skills.title': 'Skills & Technologies',
+    'skills.title': 'Skills & Projects',
+    'skills.subtitle': 'Specialized in building modern web applications with cutting-edge technologies',
+    'skills.category.frontend': 'Frontend Development',
+    'skills.category.3d': '3D Graphics & WebGL',
+    'skills.category.backend': 'Backend & Services',
     
     // Projects Section
     'projects.title': 'Featured Projects',
+    'projects.subtitle': 'Real-world applications showcasing my expertise',
     'projects.viewProject': 'View Project',
     'projects.viewCode': 'View Code',
     'projects.bookverse.title': 'BookVerse E-commerce',
@@ -90,10 +95,15 @@ const translations = {
     'about.trait4': 'Integração Firebase',
     
     // Skills Section
-    'skills.title': 'Habilidades & Tecnologias',
+    'skills.title': 'Habilidades & Projetos',
+    'skills.subtitle': 'Especializado em construir aplicações web modernas com tecnologias de ponta',
+    'skills.category.frontend': 'Desenvolvimento Frontend',
+    'skills.category.3d': 'Gráficos 3D & WebGL',
+    'skills.category.backend': 'Backend & Serviços',
     
     // Projects Section
     'projects.title': 'Projetos em Destaque',
+    'projects.subtitle': 'Aplicações reais demonstrando minha expertise',
     'projects.viewProject': 'Ver Projeto',
     'projects.viewCode': 'Ver Código',
     'projects.bookverse.title': 'BookVerse E-commerce',

@@ -3,8 +3,7 @@ import ThreeBackground from '../components/ThreeBackground';
 import Navigation from '../components/Navigation';
 import HeroSection from '../components/HeroSection';
 import AboutSection from '../components/AboutSection';
-import SkillsSection from '../components/SkillsSection';
-import ProjectsSection from '../components/ProjectsSection';
+import SkillsProjectsSection from '../components/SkillsProjectsSection';
 import ContactSection from '../components/ContactSection';
 
 const Index = () => {
@@ -16,8 +15,7 @@ const Index = () => {
       <main className="relative z-10">
         <HeroSection />
         <AboutSection />
-        <SkillsSection />
-        <ProjectsSection />
+        <SkillsProjectsSection />
         <ContactSection />
       </main>
       
