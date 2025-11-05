@@ -27,12 +27,12 @@ const translations = {
     // About Section
     'about.title': 'About Me',
     'about.greeting': 'Hello, I\'m João Estrella',
-    'about.description1': 'I\'m passionate about creating beautiful, user-friendly interfaces that provide exceptional user experiences. With a focus on modern web technologies like React, Tailwind CSS, and Three.js, I bring ideas to life through code.',
-    'about.description2': 'My journey in frontend development started with curiosity about how beautiful websites are made, and has evolved into a passion for creating immersive digital experiences.',
-    'about.trait1': 'Creative',
-    'about.trait2': 'Detail-oriented',
-    'about.trait3': 'Problem solver',
-    'about.trait4': 'Team player',
+    'about.description1': 'I\'m a front-end developer specializing in building modern web applications with React, TypeScript, and interactive 3D experiences using Three.js. I transform creative concepts into responsive, pixel-perfect interfaces that users love.',
+    'about.description2': 'With expertise in Firebase integration, e-commerce platforms, and immersive 3D visualization, I develop full-featured applications from concept to deployment. I focus on clean code, performance optimization, and creating seamless user experiences.',
+    'about.trait1': 'React & TypeScript',
+    'about.trait2': '3D Web Experiences',
+    'about.trait3': 'E-commerce Solutions',
+    'about.trait4': 'Firebase Integration',
     
     // Skills Section
     'skills.title': 'Skills & Technologies',
@@ -82,12 +82,12 @@ const translations = {
     // About Section
     'about.title': 'Sobre Mim',
     'about.greeting': 'Olá, eu sou João Estrella',
-    'about.description1': 'Sou apaixonado por criar interfaces bonitas e fáceis de usar que proporcionam experiências excepcionais ao usuário. Com foco em tecnologias web modernas como React, Tailwind CSS e Three.js, dou vida às ideias através do código.',
-    'about.description2': 'Minha jornada no desenvolvimento frontend começou com curiosidade sobre como sites bonitos são feitos, e evoluiu para uma paixão por criar experiências digitais imersivas.',
-    'about.trait1': 'Criativo',
-    'about.trait2': 'Atento aos detalhes',
-    'about.trait3': 'Solucionador de problemas',
-    'about.trait4': 'Trabalha bem em equipe',
+    'about.description1': 'Sou um desenvolvedor front-end especializado em construir aplicações web modernas com React, TypeScript e experiências 3D interativas usando Three.js. Transformo conceitos criativos em interfaces responsivas e perfeitas que os usuários adoram.',
+    'about.description2': 'Com expertise em integração Firebase, plataformas de e-commerce e visualização 3D imersiva, desenvolvo aplicações completas do conceito ao deploy. Foco em código limpo, otimização de performance e criação de experiências de usuário fluidas.',
+    'about.trait1': 'React & TypeScript',
+    'about.trait2': 'Experiências Web 3D',
+    'about.trait3': 'Soluções E-commerce',
+    'about.trait4': 'Integração Firebase',
     
     // Skills Section
     'skills.title': 'Habilidades & Tecnologias',
