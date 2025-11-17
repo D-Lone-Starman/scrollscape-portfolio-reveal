@@ -35,7 +35,8 @@ const AboutSection = () => {
                 <div className="relative bg-gradient-to-br from-purple-500/10 to-pink-500/10 rounded-2xl p-4 backdrop-blur-sm border border-white/10">
                   <img 
                     src="/lovable-uploads/dd2250c7-1259-4a2d-9f03-2f52a4a9364d.png" 
-                    alt="João Estrella"
+                    alt="João Pedro Estrella - Front-End Developer specializing in React and Three.js"
+                    loading="lazy"
                     className="w-full h-auto rounded-xl object-cover"
                   />
                 </div>

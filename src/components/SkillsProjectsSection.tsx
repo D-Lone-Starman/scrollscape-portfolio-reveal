@@ -139,7 +139,8 @@ const SkillsProjectsSection = () => {
                     {project.image ? (
                       <img 
                         src={project.image} 
-                        alt={project.title}
+                        alt={`${project.title} - ${project.description.substring(0, 60)}`}
+                        loading="lazy"
                         className="w-full h-full object-cover"
                       />
                     ) : (
