@@ -112,7 +112,7 @@ const SkillsProjectsSection = () => {
           </div>
 
           {/* Projects Section */}
-          <div className="mb-12">
+          <div id="projects" className="mb-12">
             <h3 className="text-3xl md:text-4xl font-bold text-center mb-4">
               <span className="bg-gradient-to-r from-pink-400 to-red-500 bg-clip-text text-transparent">
                 {t('projects.title')}
