@@ -43,7 +43,7 @@ const SkillsProjectsSection = () => {
       gradient: "from-purple-500 to-pink-500",
       image: loja3dImage,
       githubUrl: "https://github.com/D-Lone-Starman/rep-aula-JS",
-      liveUrl: "https://github.com/D-Lone-Starman/rep-aula-JS"
+      liveUrl: "https://lojinha3donline.vercel.app/"
     },
     {
       title: t('projects.bookverse.title'),
